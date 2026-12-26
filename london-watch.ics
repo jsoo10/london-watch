@@ -1,0 +1,900 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//London Watch//EN
+METHOD:PUBLISH
+X-WR-CALNAME:London Watch
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+SUMMARY:Metropolitan/Piccadilly closed: Rayners Lane to Uxbridge
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261227T000000Z
+UID:2026-12-26-metropolitan-piccadilly-closed-rayners-lane-to-uxbridge@lon
+ don-watch
+CATEGORIES:Transport
+DESCRIPTION:Transport. Planned closure of this section of line.\nSource: t
+ ubehound.co.uk\nChecked 2026-12-27
+LOCATION:Rayners Lane to Uxbridge
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year's Eve fireworks
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261227T000000Z
+UID:2026-12-31-new-year-s-eve-fireworks@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Expect heavy crowds and road closures 
+ around Westminster and the South Bank.\nSource: visitlondon.com events cal
+ endar\nChecked 2026-12-27
+LOCATION:London Eye and Victoria Embankment
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bank holiday: New Year's Day
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20261227T000000Z
+UID:2027-01-01-bank-holiday-new-year-s-day@london-watch
+CATEGORIES:Bank holiday
+DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
+ eering works.\nSource: standard England and Wales bank holiday rules\nChec
+ ked 2026-12-27
+LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:London New Year's Day Parade
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20261227T000000Z
+UID:2027-01-01-london-new-year-s-day-parade@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. About 1pm to 4.30pm. Piccadilly\, Rege
+ nt Street\, St James's\, Pall Mall\, Trafalgar Square\, Whitehall.\nSource
+ : londonparade.com\nChecked 2026-12-27
+LOCATION:Piccadilly to Whitehall
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:National March for Palestine
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261227T000000Z
+UID:2027-02-06-national-march-for-palestine@london-watch
+CATEGORIES:Protest
+DESCRIPTION:Protest. From 12 noon. Route not published when checked.\nSour
+ ce: palestinecampaign.org\nChecked 2026-12-27
+LOCATION:Central London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chinese New Year parade
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DTSTAMP:20261227T000000Z
+UID:2027-02-07-chinese-new-year-parade@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Date confirmed by the organiser\; prog
+ ramme to follow.\nSource: lccauk.com\nChecked 2026-12-27
+LOCATION:Trafalgar Square\, Chinatown and West End
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tube strike: RMT drivers
+DTSTART:20270217T120000Z
+DTEND:20270218T115900Z
+DTSTAMP:20261227T000000Z
+UID:2027-02-17-tube-strike-rmt-drivers@london-watch
+CATEGORIES:Strike
+DESCRIPTION:Strike. Trains thin out during the morning before noon and rec
+ over through the evening after it ends. Can be suspended at short notice\;
+  check TfL.\nSource: https://tfl.gov.uk/status-updates/strikes\nChecked 20
+ 26-12-27
+LOCATION:London Underground\, all lines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tube strike: RMT drivers
+DTSTART:20270223T120000Z
+DTEND:20270224T115900Z
+DTSTAMP:20261227T000000Z
+UID:2027-02-23-tube-strike-rmt-drivers@london-watch
+CATEGORIES:Strike
+DESCRIPTION:Strike. Trains thin out during the morning before noon and rec
+ over through the evening after it ends. Can be suspended at short notice\;
+  check TfL.\nSource: https://tfl.gov.uk/status-updates/strikes\nChecked 20
+ 26-12-27
+LOCATION:London Underground\, all lines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tube strike: RMT drivers
+DTSTART:20270225T120000Z
+DTEND:20270226T115900Z
+DTSTAMP:20261227T000000Z
+UID:2027-02-25-tube-strike-rmt-drivers@london-watch
+CATEGORIES:Strike
+DESCRIPTION:Strike. Trains thin out during the morning before noon and rec
+ over through the evening after it ends. Can be suspended at short notice\;
+  check TfL.\nSource: https://tfl.gov.uk/status-updates/strikes\nChecked 20
+ 26-12-27
+LOCATION:London Underground\, all lines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Million Women Rise march
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+DTSTAMP:20261227T000000Z
+UID:2027-03-06-million-women-rise-march@london-watch
+CATEGORIES:Protest
+DESCRIPTION:Protest. Annual march and rally. Check route nearer the day.\n
+ Source: millionwomenrise.com\nChecked 2026-12-27
+LOCATION:Central London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Country to Country
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+DTSTAMP:20261227T000000Z
+UID:2027-03-12-country-to-country@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Jubilee line and North Greenwich.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:The O2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:St Patrick's Festival
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+DTSTAMP:20261227T000000Z
+UID:2027-03-14-st-patrick-s-festival@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Parade through central London is usual
+ ly on the same day\; confirm times nearer the date.\nSource: visitlondon.c
+ om events calendar\nChecked 2026-12-27
+LOCATION:Trafalgar Square
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carabao Cup Final
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+DTSTAMP:20261227T000000Z
+UID:2027-03-21-carabao-cup-final@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Busy Metropolitan and Jubilee lines.\nSource: Wembley S
+ tadium support portal\nChecked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bank holiday: Good Friday
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+DTSTAMP:20261227T000000Z
+UID:2027-03-26-bank-holiday-good-friday@london-watch
+CATEGORIES:Bank holiday
+DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
+ eering works.\nSource: standard England and Wales bank holiday rules\nChec
+ ked 2026-12-27
+LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bank holiday: Easter Monday
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+DTSTAMP:20261227T000000Z
+UID:2027-03-29-bank-holiday-easter-monday@london-watch
+CATEGORIES:Bank holiday
+DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
+ eering works.\nSource: standard England and Wales bank holiday rules\nChec
+ ked 2026-12-27
+LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:London Landmarks Half Marathon
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20261227T000000Z
+UID:2027-04-04-london-landmarks-half-marathon@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Road closures likely on the course.\nSource: findarace.
+ com\nChecked 2026-12-27
+LOCATION:Pall Mall\, Westminster and the City
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boat Race
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20261227T000000Z
+UID:2027-04-11-boat-race@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Crowded riverside.\nSource: visitlondon.com events cale
+ ndar\nChecked 2026-12-27
+LOCATION:Thames\, Putney to Mortlake
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vaisakhi Festival
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+DTSTAMP:20261227T000000Z
+UID:2027-04-17-vaisakhi-festival@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event.\nSource: visitlondon.com events calend
+ ar\nChecked 2026-12-27
+LOCATION:Trafalgar Square
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:St George's Day
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+DTSTAMP:20261227T000000Z
+UID:2027-04-23-st-george-s-day@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Listed for 23 April\; check the event 
+ programme nearer the date.\nSource: visitlondon.com events calendar\nCheck
+ ed 2026-12-27
+LOCATION:Trafalgar Square
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:London Marathon (two days this year)
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+DTSTAMP:20261227T000000Z
+UID:2027-04-24-london-marathon-two-days-this-year@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Major road closures on both days.\nSource: visitlondon.
+ com events calendar\nChecked 2026-12-27
+LOCATION:Greenwich to The Mall
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bank holiday: Early May
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+DTSTAMP:20261227T000000Z
+UID:2027-05-03-bank-holiday-early-may@london-watch
+CATEGORIES:Bank holiday
+DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
+ eering works.\nSource: standard England and Wales bank holiday rules\nChec
+ ked 2026-12-27
+LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hackney Half Marathon
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+DTSTAMP:20261227T000000Z
+UID:2027-05-16-hackney-half-marathon@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Road closures likely in Hackney.\nSource: Eventbrite li
+ sting\nChecked 2026-12-27
+LOCATION:Hackney Marshes
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chelsea Flower Show
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270523
+DTSTAMP:20261227T000000Z
+UID:2027-05-18-chelsea-flower-show@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Busy around Sloane Square.\nSource: vi
+ sitlondon.com events calendar\nChecked 2026-12-27
+LOCATION:Royal Hospital Chelsea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eid Festival
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+DTSTAMP:20261227T000000Z
+UID:2027-05-22-eid-festival@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event.\nSource: visitlondon.com events calend
+ ar\nChecked 2026-12-27
+LOCATION:Trafalgar Square
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FA Cup Final
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+DTSTAMP:20261227T000000Z
+UID:2027-05-22-fa-cup-final@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Busy Metropolitan and Jubilee lines.\nSource: hospitali
+ tyfinder.co.uk\nChecked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GALA
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+DTSTAMP:20261227T000000Z
+UID:2027-05-28-gala@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: londontravelgeek.co.uk 2027 fest
+ ival guide\nChecked 2026-12-27
+LOCATION:Peckham Rye Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Field Day
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+DTSTAMP:20261227T000000Z
+UID:2027-05-29-field-day@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Brixton and Herne Hill stations.\nSo
+ urce: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Brockwell Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cross the Tracks
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+DTSTAMP:20261227T000000Z
+UID:2027-05-30-cross-the-tracks@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Brixton and Herne Hill stations.\nSo
+ urce: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Brockwell Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bank holiday: Spring
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+DTSTAMP:20261227T000000Z
+UID:2027-05-31-bank-holiday-spring@london-watch
+CATEGORIES:Bank holiday
+DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
+ eering works.\nSource: standard England and Wales bank holiday rules\nChec
+ ked 2026-12-27
+LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:City Splash
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+DTSTAMP:20261227T000000Z
+UID:2027-05-31-city-splash@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Brixton and Herne Hill stations.\nSo
+ urce: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Brockwell Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mighty Hoopla
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20261227T000000Z
+UID:2027-06-05-mighty-hoopla@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Brixton and Herne Hill stations.\nSo
+ urce: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Brockwell Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trooping the Colour
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+DTSTAMP:20261227T000000Z
+UID:2027-06-12-trooping-the-colour@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Road closures around The Mall and St J
+ ames's Park.\nSource: visitlondon.com events calendar\nChecked 2026-12-27
+LOCATION:Horse Guards Parade and The Mall
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hampton Court Palace Festival
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270628
+DTSTAMP:20261227T000000Z
+UID:2027-06-15-hampton-court-palace-festival@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Selected evenings.\nSource: londontravelg
+ eek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hampton Court Palace
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sam Fender at Wembley
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+DTSTAMP:20261227T000000Z
+UID:2027-06-18-sam-fender-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sam Fender at Wembley
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261227T000000Z
+UID:2027-06-20-sam-fender-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: Bon Jovi
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+DTSTAMP:20261227T000000Z
+UID:2027-06-24-bst-hyde-park-bon-jovi@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: Muse
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+DTSTAMP:20261227T000000Z
+UID:2027-06-26-bst-hyde-park-muse@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wimbledon Championships
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+DTSTAMP:20261227T000000Z
+UID:2027-06-28-wimbledon-championships@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Busy District line and Southfields.\nSource: photos4tra
+ vel.com and 98types.co.uk. Visit London lists 18 June as the start\, which
+  looks like a typo\nChecked 2026-12-27
+LOCATION:All England Club\, SW19
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: The Strokes
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+DTSTAMP:20261227T000000Z
+UID:2027-07-02-bst-hyde-park-the-strokes@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Embrace LDN
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+DTSTAMP:20261227T000000Z
+UID:2027-07-02-embrace-ldn@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: londontravelgeek.co.uk 2027 fest
+ ival guide\nChecked 2026-12-27
+LOCATION:Finsbury Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: Billie Eilish
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+DTSTAMP:20261227T000000Z
+UID:2027-07-03-bst-hyde-park-billie-eilish@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pride in London
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+DTSTAMP:20261227T000000Z
+UID:2027-07-03-pride-in-london@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Parade day. Roads closed across the We
+ st End.\nSource: visitlondon.com events calendar\nChecked 2026-12-27
+LOCATION:Central London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Slipknot at Wembley
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+DTSTAMP:20261227T000000Z
+UID:2027-07-03-slipknot-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: Céline Dion
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+DTSTAMP:20261227T000000Z
+UID:2027-07-04-bst-hyde-park-c-line-dion@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: Céline Dion
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+DTSTAMP:20261227T000000Z
+UID:2027-07-08-bst-hyde-park-c-line-dion@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: Céline Dion
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+DTSTAMP:20261227T000000Z
+UID:2027-07-09-bst-hyde-park-c-line-dion@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wireless Festival (dates unconfirmed)
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+DTSTAMP:20261227T000000Z
+UID:2027-07-09-wireless-festival-dates-unconfirmed@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Some listings give these dates\, but no o
+ rganiser announcement was found.\nSource: musicfestivalwizard.com\nChecked
+  2026-12-27
+LOCATION:Finsbury Park (unconfirmed)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: Raye
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+DTSTAMP:20261227T000000Z
+UID:2027-07-10-bst-hyde-park-raye@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kaleidoscope
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+DTSTAMP:20261227T000000Z
+UID:2027-07-10-kaleidoscope@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: londontravelgeek.co.uk 2027 fest
+ ival guide\nChecked 2026-12-27
+LOCATION:Alexandra Palace Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BST Hyde Park: Raye
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+DTSTAMP:20261227T000000Z
+UID:2027-07-11-bst-hyde-park-raye@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Busy Marble Arch and Hyde Park Corner.\nS
+ ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Hyde Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rock N Roll Circus
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+DTSTAMP:20261227T000000Z
+UID:2027-07-22-rock-n-roll-circus@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: londontravelgeek.co.uk 2027 fest
+ ival guide\nChecked 2026-12-27
+LOCATION:Gunnersbury Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Noah Kahan at Wembley
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+DTSTAMP:20261227T000000Z
+UID:2027-07-23-noah-kahan-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rathayatra procession
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+DTSTAMP:20261227T000000Z
+UID:2027-07-24-rathayatra-procession@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event.\nSource: visitlondon.com events calend
+ ar\nChecked 2026-12-27
+LOCATION:Hyde Park Corner to Trafalgar Square
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All Points East: The Chemical Brothers
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+DTSTAMP:20261227T000000Z
+UID:2027-08-20-all-points-east-the-chemical-brothers@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. More dates may be added.\nSource: londont
+ ravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Victoria Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harry Styles at Wembley
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+DTSTAMP:20261227T000000Z
+UID:2027-08-25-harry-styles-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All Points East: Phoebe Bridgers
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+DTSTAMP:20261227T000000Z
+UID:2027-08-27-all-points-east-phoebe-bridgers@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. More dates may be added.\nSource: londont
+ ravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
+LOCATION:Victoria Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harry Styles at Wembley
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+DTSTAMP:20261227T000000Z
+UID:2027-08-27-harry-styles-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harry Styles at Wembley
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+DTSTAMP:20261227T000000Z
+UID:2027-08-28-harry-styles-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Notting Hill Carnival
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270831
+DTSTAMP:20261227T000000Z
+UID:2027-08-28-notting-hill-carnival@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Very large crowds. Expect road closure
+ s and restrictions at local stations.\nSource: visitlondon.com events cale
+ ndar\nChecked 2026-12-27
+LOCATION:Notting Hill
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bank holiday: Summer
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+DTSTAMP:20261227T000000Z
+UID:2027-08-30-bank-holiday-summer@london-watch
+CATEGORIES:Bank holiday
+DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
+ eering works.\nSource: standard England and Wales bank holiday rules\nChec
+ ked 2026-12-27
+LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sam Fender at Wembley
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+DTSTAMP:20261227T000000Z
+UID:2027-09-02-sam-fender-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Black on the Square
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+DTSTAMP:20261227T000000Z
+UID:2027-09-04-black-on-the-square@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event.\nSource: visitlondon.com events calend
+ ar\nChecked 2026-12-27
+LOCATION:Trafalgar Square (check venue)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diwali in Trafalgar Square
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+DTSTAMP:20261227T000000Z
+UID:2027-10-29-diwali-in-trafalgar-square@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event.\nSource: visitlondon.com events calend
+ ar\nChecked 2026-12-27
+LOCATION:Trafalgar Square
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lord Mayor's Show
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+DTSTAMP:20261227T000000Z
+UID:2027-11-13-lord-mayor-s-show@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Road closures in the City.\nSource: vi
+ sitlondon.com events calendar\nChecked 2026-12-27
+LOCATION:City of London
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Remembrance Sunday
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+DTSTAMP:20261227T000000Z
+UID:2027-11-14-remembrance-sunday@london-watch
+CATEGORIES:Parade or street event
+DESCRIPTION:Parade or street event. Road closures around Whitehall.\nSourc
+ e: visitlondon.com events calendar\nChecked 2026-12-27
+LOCATION:Whitehall
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bank holiday: Christmas (substitute)
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+DTSTAMP:20261227T000000Z
+UID:2027-12-27-bank-holiday-christmas-substitute@london-watch
+CATEGORIES:Bank holiday
+DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
+ eering works.\nSource: standard England and Wales bank holiday rules\nChec
+ ked 2026-12-27
+LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bank holiday: Boxing Day (substitute)
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+DTSTAMP:20261227T000000Z
+UID:2027-12-28-bank-holiday-boxing-day-substitute@london-watch
+CATEGORIES:Bank holiday
+DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
+ eering works.\nSource: standard England and Wales bank holiday rules\nChec
+ ked 2026-12-27
+LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
