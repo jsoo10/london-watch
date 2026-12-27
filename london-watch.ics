@@ -25,9 +25,11 @@ DTEND;VALUE=DATE:20270101
 DTSTAMP:20261227T000000Z
 UID:2026-12-31-new-year-s-eve-fireworks@london-watch
 CATEGORIES:Parade or street event
-DESCRIPTION:Parade or street event. Expect heavy crowds and road closures 
- around Westminster and the South Bank.\nSource: visitlondon.com events cal
- endar\nChecked 2026-12-27
+DESCRIPTION:Parade or street event. Ticket needed for the Victoria Embankm
+ ent area. Road closures from midday\, some lasting past the New Year's Day
+  parade. Most TfL services run overnight\, with some stations and bus rout
+ es closed or diverted.\nSource: visitlondon.com events calendar\; TfL news
+ room\nChecked 2026-12-27
 LOCATION:London Eye and Victoria Embankment
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -61,6 +63,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Masters snooker
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261227T000000Z
+UID:2027-01-10-masters-snooker@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Date from a third-party listing\; check with the organi
+ ser.\nSource: londontravelgeek.co.uk 2027 sporting events guide\nChecked 2
+ 026-12-27
+LOCATION:Alexandra Palace
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Canary Wharf Winter Lights
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270131
+DTSTAMP:20261227T000000Z
+UID:2027-01-19-canary-wharf-winter-lights@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert. Free light festival\, 5pm to 10pm.\nSourc
+ e: visitlondon.com January guide\nChecked 2026-12-27
+LOCATION:Canary Wharf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:National March for Palestine
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -80,10 +109,26 @@ DTEND;VALUE=DATE:20270208
 DTSTAMP:20261227T000000Z
 UID:2027-02-07-chinese-new-year-parade@london-watch
 CATEGORIES:Parade or street event
-DESCRIPTION:Parade or street event. Date confirmed by the organiser\; prog
- ramme to follow.\nSource: lccauk.com\nChecked 2026-12-27
+DESCRIPTION:Parade or street event. Parade starts at 10am at Trafalgar Squ
+ are and goes via Charing Cross Road into Chinatown.\nSource: lccauk.com\; 
+ visitlondon.com February guide\nChecked 2026-12-27
 LOCATION:Trafalgar Square\, Chinatown and West End
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Six Nations: England v France
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DTSTAMP:20261227T000000Z
+UID:2027-02-14-six-nations-england-v-france@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Kick-off listed as 3.10pm. Busy trains and roads around
+  Twickenham. Date from third-party listings\; check with the organiser.\nS
+ ource: londontravelgeek.co.uk 2027 sporting events guide\nChecked 2026-12-
+ 27
+LOCATION:Allianz Stadium\, Twickenham
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -99,6 +144,21 @@ DESCRIPTION:Strike. Trains thin out during the morning before noon and rec
  26-12-27
 LOCATION:London Underground\, all lines
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Six Nations: England v Italy
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+DTSTAMP:20261227T000000Z
+UID:2027-02-20-six-nations-england-v-italy@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Kick-off listed as 4.40pm. Busy trains and roads around
+  Twickenham. Date from third-party listings\; check with the organiser.\nS
+ ource: londontravelgeek.co.uk 2027 sporting events guide\nChecked 2026-12-
+ 27
+LOCATION:Allianz Stadium\, Twickenham
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -145,6 +205,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:England Women v France
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+DTSTAMP:20261227T000000Z
+UID:2027-03-06-england-women-v-france@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Kick-off listed as 12.30pm. Busy Metropolitan and Jubil
+ ee lines.\nSource: Wembley Stadium support portal\nChecked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Country to Country
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
@@ -155,6 +228,21 @@ DESCRIPTION:Festival or concert. Busy Jubilee line and North Greenwich.\nS
  ource: londontravelgeek.co.uk 2027 festival guide\nChecked 2026-12-27
 LOCATION:The O2
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Six Nations: England v Scotland
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+DTSTAMP:20261227T000000Z
+UID:2027-03-13-six-nations-england-v-scotland@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Kick-off listed as 4.40pm. Busy trains and roads around
+  Twickenham. Date from third-party listings\; check with the organiser.\nS
+ ource: londontravelgeek.co.uk 2027 sporting events guide\nChecked 2026-12-
+ 27
+LOCATION:Allianz Stadium\, Twickenham
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -209,6 +297,19 @@ DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
  eering works.\nSource: standard England and Wales bank holiday rules\nChec
  ked 2026-12-27
 LOCATION:England
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:England v Norway
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+DTSTAMP:20261227T000000Z
+UID:2027-03-30-england-v-norway@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Kick-off listed as 7.45pm. Busy Metropolitan and Jubile
+ e lines.\nSource: Wembley Stadium support portal\nChecked 2026-12-27
+LOCATION:Wembley Stadium
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -279,6 +380,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FA Cup semi-finals
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+DTSTAMP:20261227T000000Z
+UID:2027-04-24-fa-cup-semi-finals@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Busy Metropolitan and Jubilee lines. Date from a third-
+ party listing\; check with the organiser.\nSource: londontravelgeek.co.uk 
+ 2027 sporting events guide\nChecked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bank holiday: Early May
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -290,6 +405,20 @@ DESCRIPTION:Bank holiday. Check for reduced transport timetables and engin
  ked 2026-12-27
 LOCATION:England
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Women's FA Cup Final
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+DTSTAMP:20261227T000000Z
+UID:2027-05-15-women-s-fa-cup-final@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Busy Metropolitan and Jubilee lines. Date from a third-
+ party listing\; check with the organiser.\nSource: londontravelgeek.co.uk 
+ 2027 sporting events guide\nChecked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -712,6 +841,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Tour de France Femmes: London stage
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+DTSTAMP:20261227T000000Z
+UID:2027-08-01-tour-de-france-femmes-london-stage@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Team time trial. Road closures likely. Date from a thir
+ d-party listing\; check with the organiser.\nSource: londontravelgeek.co.u
+ k 2027 sporting events guide\nChecked 2026-12-27
+LOCATION:Central London
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:All Points East: The Chemical Brothers
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
@@ -827,6 +970,46 @@ CATEGORIES:Parade or street event
 DESCRIPTION:Parade or street event.\nSource: visitlondon.com events calend
  ar\nChecked 2026-12-27
 LOCATION:Trafalgar Square (check venue)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Big Half
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+DTSTAMP:20261227T000000Z
+UID:2027-09-05-the-big-half@london-watch
+CATEGORIES:Sport
+DESCRIPTION:Sport. Road closures likely on the course. Date from a third-p
+ arty listing\; check with the organiser.\nSource: londontravelgeek.co.uk 2
+ 027 sporting events guide\nChecked 2026-12-27
+LOCATION:Tower Bridge to Greenwich
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foo Fighters at Wembley
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+DTSTAMP:20261227T000000Z
+UID:2027-09-09-foo-fighters-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foo Fighters at Wembley
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+DTSTAMP:20261227T000000Z
+UID:2027-09-11-foo-fighters-at-wembley@london-watch
+CATEGORIES:Festival or concert
+DESCRIPTION:Festival or concert.\nSource: Wembley Stadium support portal\n
+ Checked 2026-12-27
+LOCATION:Wembley Stadium
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
